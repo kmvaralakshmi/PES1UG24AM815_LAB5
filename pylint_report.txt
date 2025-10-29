@@ -1,0 +1,10 @@
+************* Module clean_inventory_system
+clean_inventory_system.py:91:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+clean_inventory_system.py:94:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+clean_inventory_system.py:121:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+clean_inventory_system.py:122:8: W0612: Unused variable 'exc' (unused-variable)
+clean_inventory_system.py:160:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+
+-----------------------------------
+Your code has been rated at 9.59/10
+
